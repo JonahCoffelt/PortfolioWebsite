@@ -100,7 +100,7 @@ function ItemPage({ getItem, backTo, backLabel }) {
         </div>
       )}
       {item.description.split("\n\n").map((paragraph, index) => (
-        <p key={index} style={styles.description}>
+        <p key={index} className="justified-text" style={styles.description}>
           {paragraph}
         </p>
       ))}
