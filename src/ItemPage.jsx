@@ -10,6 +10,51 @@ import {
   tagStyle,
 } from "./style";
 
+const youtubeUrl =
+  /(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/;
+
+function ItemMedia({ item }) {
+  const youtubeId = item.video?.match(youtubeUrl)?.[1];
+
+  if (youtubeId) {
+    return (
+      <div style={styles.videoFrame}>
+        <iframe
+          src={`https://www.youtube.com/embed/${youtubeId}?autoplay=1&mute=1&playsinline=1&rel=0`}
+          title={`${item.title} gameplay video`}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+          style={styles.iframe}
+        />
+      </div>
+    );
+  }
+
+  if (item.video) {
+    return (
+      <video
+        src={item.video}
+        poster={item.image}
+        controls
+        playsInline
+        muted
+        loop
+        autoPlay
+        style={styles.media}
+      />
+    );
+  }
+
+  return (
+    <ImageCarousel
+      key={item.slug}
+      images={item.images ?? [item.image]}
+      alt={item.title}
+    />
+  );
+}
+
 function ItemPage({ getItem, backTo, backLabel }) {
   const { slug } = useParams();
   const item = getItem(slug);
@@ -34,24 +79,7 @@ function ItemPage({ getItem, backTo, backLabel }) {
           <span key={tag} style={tagStyle}>{tag}</span>
         ))}
       </div>
-      {item.video ? (
-        <video
-          src={item.video}
-          poster={item.image}
-          controls
-          playsInline
-          muted
-          loop
-          autoPlay
-          style={styles.media}
-        />
-      ) : (
-        <ImageCarousel
-          key={item.slug}
-          images={item.images ?? [item.image]}
-          alt={item.title}
-        />
-      )}
+      <ItemMedia item={item} />
       {item.links.length > 0 && (
         <div style={styles.links}>
           {item.links.map((link) => {
@@ -112,6 +140,20 @@ const styles = {
     display: "block",
     marginBottom: "1.5rem",
     backgroundColor: "#000",
+  },
+  videoFrame: {
+    width: "100%",
+    aspectRatio: "16 / 9",
+    borderRadius: "8px",
+    overflow: "hidden",
+    marginBottom: "1.5rem",
+    backgroundColor: "#000",
+  },
+  iframe: {
+    width: "100%",
+    height: "100%",
+    border: "none",
+    display: "block",
   },
   links: {
     display: "flex",
