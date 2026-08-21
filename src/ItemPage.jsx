@@ -176,6 +176,8 @@ const styles = {
   description: {
     ...textStyle,
     marginBottom: "1rem",
+    textAlign: "justify",
+    hyphens: "none",
   },
 };
 
