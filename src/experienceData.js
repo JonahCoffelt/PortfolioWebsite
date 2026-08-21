@@ -4,7 +4,7 @@ export const experienceData = [
     slug: "tagd",
     title: "TADG Vice President",
     date: "2025 - Present",
-    image: "/tagd-dark.png",
+    image: "/tagd-wide.png",
     images: ["/tagd-audience.jpg", "/tagd-me.jpg"],
     tags: ["Python", "PyTorch", "Research"],
     links: [
@@ -18,7 +18,7 @@ export const experienceData = [
     slug: "istar",
     title: "AI Researcher @ iSTAR",
     date: "2024 - Present",
-    image: "/istar-dark.png",
+    image: "/istar-wide.png",
     images: ["/istargroup.jpg", "/istar-dark.png"],
     tags: ["Python", "PyTorch", "Research"],
     links: [

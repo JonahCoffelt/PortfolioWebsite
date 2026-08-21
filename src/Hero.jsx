@@ -15,7 +15,7 @@ function Hero() {
             <span style={styles.tag}>Musician</span>
           </div>
         </div>
-        <img src="/lakepfp.jpg" alt="Jonah Coffelt" className="hero-image" style={styles.image} />
+        <img src="/pfp.png" alt="Jonah Coffelt" className="hero-image" style={styles.image} />
       </div>
     </section>
   );
