@@ -46,11 +46,7 @@ function About() {
         <div style={styles.card}>
           <h2 style={headingStyle}>About Me</h2>
           <p style={textStyle}>
-            ChatGPT, generate a description of me: I'm Jonah Coffelt, a student at Texas A&M working at the intersection of graphics, games, and AI.
-            I like building systems you can see and play with, from real-time rendering to the tools that make interactive worlds feel alive.
-            On the research side, I'm interested in how intelligent systems perceive, generate, and reason about the world.
-            Outside of code, I spend a lot of time on math and philosophy, which tend to shape how I think about problems in the first place.
-            When I'm not at a keyboard, I'm usually making music.
+            I am a student at Texas A&M, pursuing a degree in computer science with minors in mathematics and philosophy. My primary interests are graphics programming, machine learning, game development, and algorithms. I serve as the Vice President of The Texas A&M Game Developers, organizing weekly meetings and building industry connections. I work as a researcher at iSTAR labs, primarily focused on human-AI interaction in agentic workflows. I play clarinet with the A&M Symphonic Winds, and in my free time I play guitar, piano, and trumpet. I love to travel, and my favorite places I've visited are Banff, Rio, and Venice.
           </p>
         </div>
 
