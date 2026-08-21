@@ -6,7 +6,7 @@ export const experienceData = [
     date: "2025 - Present",
     image: "/tagd-wide.png",
     images: ["/tagd-audience.jpg", "/tagd-me.jpg"],
-    tags: ["Python", "PyTorch", "Research"],
+    tags: ["LinkedIn", "Python", "Game Dev"],
     links: [
       { label: "Website", href: "https://www.tagd.club/", icon: "website" },
     ],
@@ -20,7 +20,7 @@ export const experienceData = [
     date: "2024 - Present",
     image: "/istar-wide.png",
     images: ["/istargroup.jpg", "/istar-dark.png"],
-    tags: ["Python", "PyTorch", "Research"],
+    tags: ["Python", "AI Agents", "Research"],
     links: [
       { label: "Website", href: "https://www.istar.dev/", icon: "website" },
     ],
