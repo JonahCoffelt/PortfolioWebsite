@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+:root {
+  --nav-height: 70px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  padding-top: var(--nav-height);
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: var(--nav-height);
+}
+
+.about-photo {
+  transform: rotate(var(--rotate)) translateX(var(--nudge-x)) translateY(var(--nudge-y));
+}
+
+.about-photos-phone {
+  display: none;
+}
+
+.project-card {
+  transition: transform 0.2s ease;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.project-card img {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  z-index: 2;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    height: auto !important;
+    min-height: calc(100vh - var(--nav-height, 0px));
+    max-width: 100%;
+  }
+
+  .hero-content {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .hero-text {
+    flex: none !important;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-name {
+    font-size: 2.75rem !important;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-descriptors {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: min(240px, 70vw) !important;
+    height: min(240px, 70vw) !important;
+  }
+
+  nav {
+    max-width: 100%;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .card-grid-two {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  nav ul {
+    gap: 1.1rem !important;
+  }
+
+  nav a {
+    font-size: 1.15rem !important;
+  }
+
+  .about-photo {
+    transform: rotate(var(--rotate)) rotate(var(--rotate-phone)) translateX(var(--nudge-x)) translateY(var(--nudge-y)) translateX(var(--nudge-x-phone)) translateY(var(--nudge-y-phone));
+  }
+
+  .about-wrapper {
+    display: block !important;
+  }
+
+  .about-side {
+    display: none !important;
+  }
+
+  .about-photos-phone {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+  }
+
+  .about-photos-phone .about-photo {
+    width: 22vw !important;
+    height: auto !important;
+    aspect-ratio: 4 / 5;
+    padding: 3px 3px 8px;
+    margin: 0 -1.5vw;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+  }
+
+  .about-photos-phone .about-photo:nth-child(even) {
+    margin-top: 1.25rem;
+  }
+}
+
+@media (max-width: 380px) {
+  nav ul {
+    gap: 0.85rem !important;
+  }
+
+  nav a {
+    font-size: 1rem !important;
+  }
+}
