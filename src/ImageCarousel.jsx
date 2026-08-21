@@ -59,7 +59,9 @@ function ImageCarousel({ images, alt }) {
   }
 
   if (count === 1) {
-    return <img src={images[0]} alt={alt} style={styles.image} />;
+    return (
+      <img src={images[0]} alt={alt} className="carousel-image" style={styles.image} />
+    );
   }
 
   const active = logicalIndex();
@@ -81,6 +83,7 @@ function ImageCarousel({ images, alt }) {
               key={`${src}-${i}`}
               src={src}
               alt={`${alt} ${i === 0 ? count : i === slides.length - 1 ? 1 : i} of ${count}`}
+              className="carousel-image"
               style={{
                 ...styles.slide,
                 width: `${100 / slides.length}%`,
