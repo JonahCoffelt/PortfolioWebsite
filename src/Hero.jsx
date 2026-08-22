@@ -5,8 +5,8 @@ function Hero() {
     <section id="home" className="hero" style={styles.section}>
       <div className="hero-content" style={styles.content}>
         <div className="hero-text" style={styles.textContent}>
-          <h1 className="hero-name" style={styles.name}>Hi, I'm Jonah</h1>
-          <div className="hero-descriptors" style={styles.descriptors}>
+          <h1 className="hero-name rise" style={styles.name}>Hi, I'm Jonah</h1>
+          <div className="hero-descriptors rise rise-2" style={styles.descriptors}>
             <span style={styles.tag}>Graphics Programmer</span>
             <span style={styles.tag}>Game Developer</span>
             <span style={styles.tag}>AI Researcher</span>
@@ -15,7 +15,7 @@ function Hero() {
             <span style={styles.tag}>Musician</span>
           </div>
         </div>
-        <img src="/pfp.png" alt="Jonah Coffelt" className="hero-image" style={styles.image} />
+        <img src="/pfp.png" alt="Jonah Coffelt" className="hero-image rise rise-3" style={styles.image} />
       </div>
     </section>
   );

@@ -1,11 +1,13 @@
 import { Link } from "react-router-dom";
 import { sectionStyle, headingStyle, textStyle, sectionBackground, tagStyle } from "./style";
+import { useReveal } from "./useReveal";
 
 function CardSection({ id, title, items, pathPrefix, columns = 1 }) {
   const twoUp = columns === 2;
+  const [revealRef, revealClass] = useReveal();
 
   return (
-    <section id={id} style={sectionStyle}>
+    <section id={id} ref={revealRef} className={revealClass} style={sectionStyle}>
       <h2 style={headingStyle}>{title}</h2>
       <div className={twoUp ? "card-grid-two" : undefined} style={twoUp ? styles.gridTwo : styles.grid}>
         {items.map((item, index) => (

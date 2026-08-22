@@ -1,4 +1,5 @@
 import { colors, sectionStyle, headingStyle, textStyle, sectionBackground } from "./style";
+import { useReveal } from "./useReveal";
 
 const leftPhotos = [
   { src: "/me-ruya-headphones.jpg", rotate: "-12deg", width: 170, nudge: "0.75rem", nudgeY: "0.75rem", nudgePhone: "-1.0rem", nudgeYPhone: "0.0rem", rotatePhone: "0deg" },
@@ -33,9 +34,14 @@ function Photo({ src, rotate, width, nudge, nudgeY, nudgePhone = "0", nudgeYPhon
 
 function About() {
   const allPhotos = [...leftPhotos, ...rightPhotos];
+  const [revealRef, revealClass] = useReveal();
 
   return (
-    <div className="about-wrapper" style={styles.wrapper}>
+    <div
+      className={`about-wrapper ${revealClass}`}
+      ref={revealRef}
+      style={styles.wrapper}
+    >
       <div className="about-side" style={{ ...styles.side, ...styles.sideLeft }}>
         {leftPhotos.map((photo) => (
           <Photo key={photo.src} {...photo} />

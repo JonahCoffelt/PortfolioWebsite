@@ -1,9 +1,12 @@
 import { colors, sectionStyle, headingStyle, textStyle } from "./style";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { useReveal } from "./useReveal";
 
 function Contact() {
+  const [revealRef, revealClass] = useReveal();
+
   return (
-    <section id="contact" style={sectionStyle}>
+    <section id="contact" ref={revealRef} className={revealClass} style={sectionStyle}>
       <h2 style={headingStyle}>Contact</h2>
       <div style={styles.links}>
         <a href="mailto:coffelt.jonah@tamu.edu" style={styles.link} target="_blank" rel="noopener noreferrer">

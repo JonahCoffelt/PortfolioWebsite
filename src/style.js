@@ -31,7 +31,7 @@ export const font = {
   family: '"Inter", sans-serif',
   google:
     "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap",
-  navSize: "1.5rem",
+  navSize: "1.2rem",
   headingSize: "3rem",
   textSize: "1.25rem",
 };
