@@ -52,7 +52,7 @@ function About() {
         <div style={styles.card}>
           <h2 style={headingStyle}>About Me</h2>
           <p className="justified-text" style={styles.text}>
-            I am a student at Texas A&M, pursuing a degree in computer science with minors in mathematics and philosophy. My primary interests are graphics programming, machine learning, game development, and algorithms. I serve as the Vice President of The Texas A&M Game Developers, organizing weekly meetings and building industry connections. I work as a researcher at iSTAR labs, primarily focused on human-AI interaction in agentic workflows. I play clarinet with the A&M Symphonic Winds, and in my free time I play guitar, piano, and trumpet. I love to travel, and my favorite places I've visited are Banff, Rio, and Venice.
+            I am a student at Texas A&M, pursuing a degree in computer science with minors in mathematics and philosophy. I have a 4.0 GPA, Dean's Honor Roll, and the A&M President's Endowed Scholarship. My primary interests are graphics programming, machine learning, game development, and algorithms. I serve as the Vice President of The Texas A&M Game Developers, organizing weekly meetings and building industry connections. I work as a researcher at iSTAR labs, primarily focused on human-AI interaction in agentic workflows. I play clarinet with the A&M Symphonic Winds, and in my free time I play guitar, piano, and trumpet. I love to travel, and my favorite places I've visited are Banff, Rio, and Venice.
           </p>
         </div>
 
