@@ -67,7 +67,7 @@ const styles = {
     position: "relative",
   },
   image: {
-    width: "300px",
+    width: "100px",
     flex: "1 1 300px",
     height: "220px",
     objectFit: "cover",
@@ -78,7 +78,7 @@ const styles = {
     objectFit: "cover",
   },
   cardText: {
-    flex: "2 1 300px",
+    flex: "2 1 500px",
     padding: "1.5rem",
     display: "flex",
     flexDirection: "column",
