@@ -9,6 +9,7 @@ import {
   FaEnvelope,
   FaLink,
 } from "react-icons/fa";
+import { SiHuggingface } from "react-icons/si";
 
 export const linkIcons = {
   github: FaGithub,
@@ -22,6 +23,7 @@ export const linkIcons = {
   x: FaTwitter,
   email: FaEnvelope,
   link: FaLink,
+  huggingface: SiHuggingface,
 };
 
 export function getLinkIcon(name) {

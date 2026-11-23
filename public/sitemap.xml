@@ -9,11 +9,23 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jonahcoffelt.com/projects/minecraft-python-edition</loc>
+    <loc>https://jonahcoffelt.com/projects/optimizing-compiler</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jonahcoffelt.com/projects/wickml</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jonahcoffelt.com/projects/operating-system</loc>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jonahcoffelt.com/projects/cpu-design</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jonahcoffelt.com/games/minecraft-python-edition</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -26,6 +38,14 @@
   </url>
   <url>
     <loc>https://jonahcoffelt.com/games/independance-day</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jonahcoffelt.com/experience/dive-lab</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jonahcoffelt.com/experience/spaceteamspro</loc>
     <priority>0.8</priority>
   </url>
   <url>
